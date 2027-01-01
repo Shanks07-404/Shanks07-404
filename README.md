@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=a16594b2" alt="Vrushank Tipnis — data → machine learning → agentic AI" width="100%" />
+<img src="assets/hero.svg?v=6808d22e" alt="Vrushank Tipnis — data → machine learning → agentic AI" width="100%" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/vrushanktipnis13/"><img src="assets/chip-linkedin.svg?v=9ff103e3" height="34" alt="linkedin" /></a>
-<a href="mailto:vrushank.works@gmail.com"><img src="assets/chip-email.svg?v=ce976829" height="34" alt="email" /></a>
+<a href="https://www.linkedin.com/in/vrushanktipnis13/"><img src="assets/chip-linkedin.svg?v=ad6eb3ea" height="34" alt="linkedin" /></a>
+<a href="mailto:vrushank.works@gmail.com"><img src="assets/chip-email.svg?v=b4c93375" height="34" alt="email" /></a>
 
 <img src="assets/divider.svg?v=b12f16d3" width="100%" alt="" />
 
@@ -19,7 +19,7 @@ I like understanding things from the inside. I wrote an autograd engine before t
 
 Open to **AI/ML engineering internships**.
 
-<div align="center"><img src="assets/toolkit.svg?v=31f4d3b7" alt="Toolkit" width="100%" /></div>
+<div align="center"><img src="assets/toolkit.svg?v=722cd6a6" alt="Toolkit" width="100%" /></div>
 
 <div align="center"><img src="assets/divider.svg?v=b12f16d3" width="100%" alt="" /></div>
 
@@ -27,13 +27,13 @@ Open to **AI/ML engineering internships**.
 
 <sub>*three internships, each one a layer further up the stack.*</sub>
 
-<div align="center"><img src="assets/experience.svg?v=76c21571" alt="Internships" width="100%" /></div>
+<div align="center"><img src="assets/experience.svg?v=0080c644" alt="Internships" width="100%" /></div>
 
 ### `03` &nbsp;CURRENTLY
 
 <sub>*research that isn't finished yet, and a paper moving onto real hardware.*</sub>
 
-<div align="center"><img src="assets/now.svg?v=07a0d548" alt="Current work" width="100%" /></div>
+<div align="center"><img src="assets/now.svg?v=eafa020e" alt="Current work" width="100%" /></div>
 
 <div align="center"><img src="assets/divider.svg?v=b12f16d3" width="100%" alt="" /></div>
 
@@ -43,16 +43,16 @@ Open to **AI/ML engineering internships**.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/Cassini-Vivant"><img src="assets/win-1.svg?v=ed5f9000" width="100%" alt="win-1" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/ProjectKit"><img src="assets/win-2.svg?v=1070e1bb" width="100%" alt="win-2" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/Cassini-Vivant"><img src="assets/win-1.svg?v=13d4a212" width="100%" alt="win-1" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/ProjectKit"><img src="assets/win-2.svg?v=8ec76007" width="100%" alt="win-2" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/win-3.svg?v=292a1d9e" width="100%" alt="win-3" /></td>
-<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/Project-Hermes"><img src="assets/win-4.svg?v=ab1ed942" width="100%" alt="win-4" /></a></td>
+<td width="50%" valign="top"><img src="assets/win-3.svg?v=4972f549" width="100%" alt="win-3" /></td>
+<td width="50%" valign="top"><a href="https://github.com/Shanks07-404/Project-Hermes"><img src="assets/win-4.svg?v=37a1fedb" width="100%" alt="win-4" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/win-5.svg?v=6727921d" width="100%" alt="win-5" /></td>
-<td width="50%" valign="top"><img src="assets/win-6.svg?v=77e21e49" width="100%" alt="win-6" /></td>
+<td width="50%" valign="top"><img src="assets/win-5.svg?v=2408fd7a" width="100%" alt="win-5" /></td>
+<td width="50%" valign="top"><img src="assets/win-6.svg?v=967f8e8f" width="100%" alt="win-6" /></td>
 </tr>
 </table>
 
@@ -64,9 +64,9 @@ Open to **AI/ML engineering internships**.
 
 <div align="center">
 
-<img src="assets/stats.svg?v=845950ca" alt="GitHub stats" width="100%" />
+<img src="assets/stats.svg?v=fd2c3a2a" alt="GitHub stats" width="100%" />
 
-<img src="assets/buildlog.svg?v=d8e507b5" alt="Build log: every public repo by start date" width="100%" />
+<img src="assets/buildlog.svg?v=f148d1d1" alt="Build log: every public repo by start date" width="100%" />
 
 </div>
 
@@ -74,7 +74,7 @@ Open to **AI/ML engineering internships**.
 
 <sub>*the same year, eaten one square at a time.*</sub>
 
-<div align="center"><img src="assets/snake.svg?v=af310dfb" alt="Contribution snake" width="100%" /></div>
+<div align="center"><img src="assets/snake.svg?v=7ad367d8" alt="Contribution snake" width="100%" /></div>
 
 <div align="center">
 
